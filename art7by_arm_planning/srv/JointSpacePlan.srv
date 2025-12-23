@@ -1,0 +1,8 @@
+string arm
+string input_mode
+float64[] target_joints
+float64[] target_rads
+---
+bool success
+string message
+trajectory_msgs/JointTrajectory trajectory

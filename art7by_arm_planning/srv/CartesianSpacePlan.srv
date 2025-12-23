@@ -1,0 +1,10 @@
+string arm
+geometry_msgs/Point left_target_position
+geometry_msgs/Quaternion left_target_orientation
+geometry_msgs/Point right_target_position
+geometry_msgs/Quaternion right_target_orientation
+bool avoid_collision
+---
+bool success
+string message
+trajectory_msgs/JointTrajectory trajectory
